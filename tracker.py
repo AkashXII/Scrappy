@@ -1,5 +1,5 @@
 from datetime import datetime
-from scraper import get_amazon_info
+from scrapper import get_amazon_info
 from database import init_db, log_price, get_lowest_recorded, get_all_products, update_last_alerted
 from emailer import send_alert
 
